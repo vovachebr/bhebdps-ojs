@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPG-поединки</title>
+</head>
+<body>
+  <h1>RPG-поединки</h1>
+  <p>Результат смотри в консоли браузера.</p>
+
+  <script src="rpg.js"></script>
+  <script>
+
+    const players = [
+      new Warrior(0, 'Алёша Попович'),
+      new Archer(3, 'Леголас'),
+      new Mage(6, 'Гендальф'),
+      new Dwarf(9, 'Гном'),
+      new Crossbowman(12, 'Арбалетчик'),
+      new Demiurge(15, 'Демиург')
+    ];
+
+    const winner = play(players);
+
+    document.body.insertAdjacentHTML(
+      'beforeend',
+      `<h2>Победитель: ${winner ? winner.name : 'нет'}</h2>`
+    );
+  </script>
+</body>
+</html>
